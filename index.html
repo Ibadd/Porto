@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Itsfan Ibadussholih — AI Evaluation &amp; QA Specialist</title>
+  <meta
+    name="description"
+    content="Portfolio and CV overview of Muhammad Itsfan Ibadussholih — AI Evaluation & QA Specialist, Data Annotator, and Informatics Engineering Graduate based in Malang, Indonesia."
+  />
+  <meta property="og:title" content="Muhammad Itsfan Ibadussholih — AI Evaluation &amp; QA Specialist" />
+  <meta
+    property="og:description"
+    content="Remote AI model evaluation, fact-checking, multimodal &amp; robotics video QA, backed by an Informatics Engineering degree (GPA 3.84)."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    // Apply saved theme early to prevent flash of wrong theme
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("porto-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">MI</span>
+        <span class="brand-text">Itsfan<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#expertise" class="nav-link" data-i18n="nav.expertise">Expertise</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#credentials" class="nav-link" data-i18n="nav.credentials">Credentials</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Toggle -->
+        <button
+          type="button"
+          class="control-pill lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language"
+          title="Switch language (EN / ID)"
+        >
+          <span class="lang-option is-active" data-lang="en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-option" data-lang="id">ID</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button
+          type="button"
+          class="control-pill icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="control-pill icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Open to Remote AI Evaluation &amp; QA Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Muhammad Itsfan<br />
+            <span class="gradient-text">Ibadussholih</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            AI Evaluation &amp; QA Specialist · Informatics Engineering Graduate
+          </p>
+
+          <p class="hero-description" data-i18n="hero.description">
+            Independent contractor specializing in AI model evaluation, fact-checking, multimodal quality assessment, and robotics video annotation QA — backed by an Informatics Engineering background and web development fundamentals.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Get in Touch</a>
+            <a href="#experience" class="btn btn-secondary" data-i18n="hero.ctaExperience">Explore Experience</a>
+            <a
+              href="https://www.linkedin.com/in/muhammaditsfan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>LinkedIn</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile Snapshot">
+          <div class="card-header-row">
+            <span class="mono-label" data-i18n="snapshot.label">PROFILE SNAPSHOT</span>
+            <span class="location-pill">Malang, ID</span>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <span class="metric-value">2024–Now</span>
+              <span class="metric-label" data-i18n="snapshot.m1">Remote AI &amp; QA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">3.84</span>
+              <span class="metric-label" data-i18n="snapshot.m2">Informatics GPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4 Roles</span>
+              <span class="metric-label" data-i18n="snapshot.m3">Text · Image · Video</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">Fluent</span>
+              <span class="metric-label" data-i18n="snapshot.m4">English &amp; Indonesian</span>
+            </div>
+          </div>
+
+          <div class="snapshot-focus">
+            <span class="mono-label" data-i18n="snapshot.focusLabel">CORE FOCUS</span>
+            <ul class="focus-list">
+              <li data-i18n="snapshot.f1">LLM Fact-Checking &amp; Claim Verification</li>
+              <li data-i18n="snapshot.f2">Robotics Video Temporal &amp; Action QA</li>
+              <li data-i18n="snapshot.f3">Instruction Following, Safety &amp; Rubric QA</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Expertise -->
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-label" data-i18n="expertise.eyebrow">CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="expertise.title">How I Contribute to AI &amp; Software Quality</h2>
+          <p class="section-desc" data-i18n="expertise.desc">
+            Combining rigorous rubric-based evaluation with a technical computer science foundation.
+          </p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="expertise.c1Title">LLM Evaluation &amp; Fact-Checking</h3>
+            <p data-i18n="expertise.c1Body">
+              Assessing prompt viability, verifying model claims against up-to-date sources, deflecting hallucinations, and grading responses for instruction following, safety, and relevance.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+                <path d="M10 9l5 3-5 3V9z"></path>
+                <path d="M8 21h8"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="expertise.c2Title">Multimodal &amp; Video QA Review</h3>
+            <p data-i18n="expertise.c2Body">
+              Auditing robot manipulation video datasets for hierarchical action labels and temporal segmentation, alongside evaluating AI-generated images and annotator submissions.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="expertise.c3Title">Software &amp; Web Foundations</h3>
+            <p data-i18n="expertise.c3Body">
+              Informatics Engineering graduate experienced with Python, PHP, Laravel, HTML/CSS, SQL fundamentals, and Git-based bug resolution alongside QA teams.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline with Interactive Filter -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="mono-label" data-i18n="experience.eyebrow">WORK HISTORY</span>
+            <h2 class="section-title" data-i18n="experience.title">Experience Timeline</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter experience by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="filter.all">All</span>
+              <span class="filter-count">5</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">
+              <span data-i18n="filter.ai">AI &amp; QA</span>
+              <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="tech" role="tab" aria-selected="false">
+              <span data-i18n="filter.tech">Software</span>
+              <span class="filter-count">1</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="timeline" id="experience-list">
+          <!-- Item 1: Welo Data -->
+          <article class="timeline-card reveal" data-category="ai">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.welo.date">Nov 2026</span>
+              <span class="tag tag-ai" data-i18n="tag.ai">AI &amp; QA</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.welo.role">QA Reviewer — Video Annotation (Project-Based)</h3>
+                  <p class="timeline-company">Welo Data (Welocalize) · <span data-i18n="meta.remote">Remote</span></p>
+                </div>
+              </div>
+              <ul class="timeline-points">
+                <li data-i18n="exp.welo.p1">Reviewed robot manipulation videos to verify action labels, temporal segmentation, and annotation accuracy.</li>
+                <li data-i18n="exp.welo.p2">Assessed hierarchical action labels across atomic motions, subtasks, and overall task objectives.</li>
+                <li data-i18n="exp.welo.p3">Identified and corrected inaccurate action descriptions, temporal boundaries, and labeling inconsistencies under project QA guidelines.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 2: TrustScale Data Annotator -->
+          <article class="timeline-card reveal" data-category="ai">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.tsAnnotator.date">Jul 2024 – Present</span>
+              <span class="tag tag-ai" data-i18n="tag.ai">AI &amp; QA</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.tsAnnotator.role">Data Annotator</h3>
+                  <p class="timeline-company">TrustScale · <span data-i18n="meta.remote">Remote</span></p>
+                </div>
+              </div>
+              <ul class="timeline-points">
+                <li data-i18n="exp.tsAnnotator.p1">Evaluated whether prompts are viable for reliable fact-checking.</li>
+                <li data-i18n="exp.tsAnnotator.p2">Assessed AI model responses against strict evaluation guidelines.</li>
+                <li data-i18n="exp.tsAnnotator.p3">Fact-checked model claims using up-to-date sources and deflected inaccurate claims.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 3: OneForma -->
+          <article class="timeline-card reveal" data-category="ai">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.oneforma.date">Mar 2025 – Oct 2026</span>
+              <span class="tag tag-ai" data-i18n="tag.ai">AI &amp; QA</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.oneforma.role">Data Annotator</h3>
+                  <p class="timeline-company">OneForma · <span data-i18n="meta.remote">Remote</span></p>
+                </div>
+              </div>
+              <ul class="timeline-points">
+                <li data-i18n="exp.oneforma.p1">Evaluated AI-generated text and visual content across multiple annotation workflows using defined metrics and criteria.</li>
+                <li data-i18n="exp.oneforma.p2">Graded model outputs for instruction following, factuality, safety, localization, relevance, and comparative response quality.</li>
+                <li data-i18n="exp.oneforma.p3">Assessed AI-generated images against prompts, conducted English proofreading, and reviewed AI communication alignment with user intent.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 4: TrustScale Reviewer / QA -->
+          <article class="timeline-card reveal" data-category="ai">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.tsQa.date">Dec 2024 – Sep 2025</span>
+              <span class="tag tag-ai" data-i18n="tag.ai">AI &amp; QA</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.tsQa.role">Reviewer / QA</h3>
+                  <p class="timeline-company">TrustScale · <span data-i18n="meta.remote">Remote</span></p>
+                </div>
+              </div>
+              <ul class="timeline-points">
+                <li data-i18n="exp.tsQa.p1">Reviewed completed annotations produced by fellow annotators to ensure rubric compliance.</li>
+                <li data-i18n="exp.tsQa.p2">Provided corrected and higher-quality annotations when submissions fell short of quality standards.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 5: PT. Tali Cahaya Buana -->
+          <article class="timeline-card reveal" data-category="tech">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="exp.intern.date">Aug 2022 – Sep 2022</span>
+              <span class="tag tag-tech" data-i18n="tag.tech">Software</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <div>
+                  <h3 data-i18n="exp.intern.role">Software &amp; QA Intern</h3>
+                  <p class="timeline-company">PT. Tali Cahaya Buana · Bandung</p>
+                </div>
+              </div>
+              <ul class="timeline-points">
+                <li data-i18n="exp.intern.p1">Supported the central programming and QA team in diagnosing and fixing bugs and errors flagged by QA and pushed to Git.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Skills -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-label" data-i18n="cred.eyebrow">BACKGROUND</span>
+          <h2 class="section-title" data-i18n="cred.title">Education, Certifications &amp; Skills</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Education & Certifications -->
+          <div class="stack-col">
+            <article class="info-card reveal">
+              <div class="info-card-top">
+                <span class="mono-label" data-i18n="cred.eduLabel">EDUCATION</span>
+                <span class="badge-accent">GPA 3.84</span>
+              </div>
+              <h3 data-i18n="cred.eduDegree">Bachelor of Informatics Engineering</h3>
+              <p class="info-sub">Universitas Muhammadiyah Malang · Malang</p>
+              <p class="info-date" data-i18n="cred.eduDate">September 2019 – September 2024</p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="info-card-top">
+                <span class="mono-label" data-i18n="cred.certLabel">CERTIFICATIONS</span>
+              </div>
+
+              <div class="cert-list">
+                <div class="cert-item">
+                  <div>
+                    <h4>ORACLE Database Foundations</h4>
+                    <p class="info-date" data-i18n="cred.oracleDate">May 2021 – Present</p>
+                  </div>
+                </div>
+                <div class="cert-item">
+                  <div>
+                    <h4 data-i18n="cred.webCertTitle">Web Developer — Certificate of Competence</h4>
+                    <p class="info-sub-sm" data-i18n="cred.webCertDesc">
+                      Software Development (Web Developer) · Reg. No. TIK 1220 06163 2022
+                    </p>
+                    <p class="info-date" data-i18n="cred.webCertDate">Issued March 2023 (Valid through March 2026)</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Skills & Languages -->
+          <div class="stack-col">
+            <article class="info-card reveal">
+              <div class="info-card-top">
+                <span class="mono-label" data-i18n="cred.skillsLabel">SKILLS &amp; STACK</span>
+              </div>
+
+              <div class="skill-group">
+                <h4 data-i18n="cred.aiSkillsTitle">AI Evaluation &amp; Quality Assurance</h4>
+                <div class="pill-wrap">
+                  <span class="skill-pill">Fact-Checking</span>
+                  <span class="skill-pill">Prompt Viability</span>
+                  <span class="skill-pill">Instruction Following</span>
+                  <span class="skill-pill">Safety &amp; Relevance</span>
+                  <span class="skill-pill">Comparative Evaluation</span>
+                  <span class="skill-pill">Video Temporal QA</span>
+                  <span class="skill-pill">Image Prompt Eval</span>
+                  <span class="skill-pill">English Proofreading</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4 data-i18n="cred.techSkillsTitle">Technical &amp; Productivity</h4>
+                <div class="pill-wrap">
+                  <span class="skill-pill">Python</span>
+                  <span class="skill-pill">PHP</span>
+                  <span class="skill-pill">Laravel</span>
+                  <span class="skill-pill">HTML &amp; CSS</span>
+                  <span class="skill-pill">Git</span>
+                  <span class="skill-pill">MS Office</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="info-card-top">
+                <span class="mono-label" data-i18n="cred.langLabel">LANGUAGES</span>
+              </div>
+              <div class="lang-grid">
+                <div class="lang-row">
+                  <span>English</span>
+                  <span class="lang-level" data-i18n="lang.fluent">Fluent</span>
+                </div>
+                <div class="lang-row">
+                  <span>Bahasa Indonesia</span>
+                  <span class="lang-level" data-i18n="lang.native">Native</span>
+                </div>
+                <div class="lang-row">
+                  <span>Javanese</span>
+                  <span class="lang-level" data-i18n="lang.fluent">Fluent</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="mono-label" data-i18n="contact.eyebrow">CONTACT</span>
+            <h2 class="section-title" data-i18n="contact.title">Let’s Connect</h2>
+            <p class="section-desc" data-i18n="contact.desc">
+              Available for remote AI evaluation, data annotation QA, and entry-level software or QA collaborations. Eligible to work in Indonesia and open to global remote teams.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <a href="mailto:muhammaditsfan@gmail.com" class="email-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>muhammaditsfan@gmail.com</span>
+              </a>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-i18n="contact.copy">
+                Copy
+              </button>
+            </div>
+
+            <a
+              href="https://www.linkedin.com/in/muhammaditsfan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary linkedin-btn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+              </svg>
+              <span data-i18n="contact.linkedin">Connect on LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Muhammad Itsfan Ibadussholih</p>
+      <p class="footer-note" data-i18n="footer.note">Malang, Indonesia · Supporting CV Portfolio</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
