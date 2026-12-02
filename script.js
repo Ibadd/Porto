@@ -21,7 +21,7 @@
 
       "snapshot.label": "PROFILE SNAPSHOT",
       "snapshot.m1": "Remote AI & QA",
-      "snapshot.m2": "Informatics GPA",
+      "snapshot.m2": "GPA",
       "snapshot.m3": "Text · Image · Video",
       "snapshot.langId": "Indonesian",
       "snapshot.langJv": "Javanese",
@@ -135,7 +135,7 @@
 
       "snapshot.label": "RINGKASAN PROFIL",
       "snapshot.m1": "AI & QA Remote",
-      "snapshot.m2": "IPK Informatika",
+      "snapshot.m2": "IPK",
       "snapshot.m3": "Teks · Gambar · Video",
       "snapshot.langId": "Indonesia",
       "snapshot.langJv": "Jawa",
