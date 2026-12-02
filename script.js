@@ -115,7 +115,7 @@
       "contact.copy": "Copy",
       "contact.copied": "Copied",
       "contact.linkedin": "Connect on LinkedIn",
-      "footer.note": "Malang, Indonesia · Supporting CV Portfolio",
+      "footer.note": "Malang, Indonesia · CV Portfolio",
       "toast.emailCopied": "Email address copied to clipboard.",
       "toast.copyError": "Could not copy automatically. Please use the email link."
     },
