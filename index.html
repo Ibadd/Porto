@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet"
   />
 
@@ -39,7 +39,12 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
 
   <!-- Header / Navbar -->
   <header class="site-header" id="top">
@@ -96,9 +101,11 @@
           aria-controls="nav-links"
           aria-label="Toggle navigation menu"
         >
-          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
         </button>
       </div>
     </div>
@@ -255,7 +262,8 @@
             <h2 class="section-title" data-i18n="experience.title">Experience Timeline</h2>
           </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filter experience by category">
+          <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter experience by category">
+            <span class="filter-indicator" id="filter-indicator" aria-hidden="true"></span>
             <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
               <span data-i18n="filter.all">All</span>
               <span class="filter-count">5</span>
@@ -272,6 +280,10 @@
         </div>
 
         <div class="timeline" id="experience-list">
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-fill" id="timeline-rail-fill"></div>
+          </div>
+
           <!-- Item 1: Welo Data -->
           <article class="timeline-card reveal" data-category="ai">
             <div class="timeline-meta">
@@ -502,8 +514,15 @@
                 </svg>
                 <span>muhammaditsfan@gmail.com</span>
               </a>
-              <button type="button" class="copy-btn" id="copy-email-btn" data-i18n="contact.copy">
-                Copy
+              <button type="button" class="copy-btn" id="copy-email-btn">
+                <svg class="copy-icon copy-icon-default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="copy-icon copy-icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-label" data-i18n="contact.copy">Copy</span>
               </button>
             </div>
 
@@ -531,8 +550,13 @@
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span class="toast-text" id="toast-text"></span>
+  </div>
 
-  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

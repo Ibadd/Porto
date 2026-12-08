@@ -10,3 +10,7 @@ desktop.ini
 .env
 .env.local
 .vercel
+
+#Code Snippets
+AGENTS.md
+.agents/
