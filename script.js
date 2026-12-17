@@ -115,6 +115,7 @@
       "contact.copy": "Copy",
       "contact.copied": "Copied",
       "contact.linkedin": "Connect on LinkedIn",
+      "contact.github": "View GitHub",
       "footer.note": "Malang, Indonesia · CV Portfolio",
       "toast.emailCopied": "Email address copied to clipboard.",
       "toast.copyError": "Could not copy automatically. Please use the email link."
@@ -231,6 +232,7 @@
       "contact.copy": "Salin",
       "contact.copied": "Tersalin",
       "contact.linkedin": "Terhubung di LinkedIn",
+      "contact.github": "Lihat GitHub",
       "footer.note": "Malang, Indonesia · Portofolio Pendukung CV",
       "toast.emailCopied": "Alamat email berhasil disalin.",
       "toast.copyError": "Gagal menyalin otomatis. Silakan klik tautan email langsung."

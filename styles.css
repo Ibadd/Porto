@@ -1385,8 +1385,35 @@ button {
   display: block;
 }
 
-.linkedin-btn {
+.contact-social-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   width: 100%;
+}
+
+.linkedin-btn,
+.github-btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-inline: 1.05rem;
+  text-align: center;
+}
+
+.linkedin-btn svg,
+.github-btn svg {
+  flex-shrink: 0;
+}
+
+.github-btn {
+  background-color: var(--bg-pill);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.github-btn:hover {
+  background-color: var(--bg-pill-hover);
+  border-color: var(--border-highlight);
 }
 
 .site-footer {
